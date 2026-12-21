@@ -156,5 +156,3 @@ Preguntas de ejemplo, de menor a mayor:
 ## Fuente
 
 Repositorio oficial de Microsoft: [microsoft/powerbi-modeling-mcp](https://github.com/microsoft/powerbi-modeling-mcp)
-
-Video con la instalación paso a paso: [YouTube](https://www.youtube.com/watch?v=diKwURHwisw)
