@@ -37,7 +37,7 @@ npx -v
 
 Si los dos devuelven un número de versión, seguí. Si dice que no reconoce el comando, reiniciá la PC después de instalar Node.js y probá de nuevo.
 
-## 2. Configurar el MCP en Claude Desktop
+## 2. Configurar el MCP en Claude Desktop (Video 1)
 
 1.  Abrí Claude Desktop.
 
@@ -79,7 +79,7 @@ Si los dos devuelven un número de versión, seguí. Si dice que no reconoce el 
 
 **Qué hace la línea env:** acepta de entrada los términos de uso (EULA) de Microsoft, así el servidor no los pide en el primer chat. Leelos en el repositorio oficial antes de usarlo (ver link al final).
 
-## 3. Reiniciar Claude Desktop de verdad
+## 3. Reiniciar Claude Desktop de verdad (Video 2)
 
 Cerrar la ventana no alcanza: Claude sigue corriendo en segundo plano y no lee la configuración nueva.
 
